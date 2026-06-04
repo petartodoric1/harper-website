@@ -317,20 +317,24 @@ function App() {
             <div className="mt-12 grid gap-6 lg:grid-cols-3">
               {projects.map((project, index) => (
                 <article key={project.title} className="group border border-[#DDE2E8] bg-white">
-                  <div className="relative flex h-44 items-center justify-center bg-[#101214] p-5 text-white sm:h-48">
-                    <p className="absolute left-5 top-5 text-sm font-black text-[#6AA6FF]">0{index + 1}</p>
-                    <span className="absolute right-5 top-5 border border-white/20 px-3 py-1 text-xs font-black uppercase tracking-wide text-[#D9E8FF]">
-                      {project.status}
-                    </span>
-                    {project.logo ? (
-                      <img
-                        src={project.logo}
-                        alt={`${project.title} logo`}
-                        className="max-h-32 w-full max-w-[18rem] object-contain drop-shadow-[0_18px_28px_rgba(0,0,0,0.35)] sm:max-h-36"
-                      />
-                    ) : (
-                      <p className="max-w-[15rem] text-center text-2xl font-black">{project.title}</p>
-                    )}
+                  <div className="flex min-h-48 flex-col bg-[#101214] p-5 text-white sm:min-h-52">
+                    <div className="flex items-start justify-between gap-4">
+                      <p className="text-sm font-black text-[#6AA6FF]">0{index + 1}</p>
+                      <span className="shrink-0 whitespace-nowrap border border-white/20 px-3 py-1 text-xs font-black uppercase tracking-wide text-[#D9E8FF]">
+                        {project.status}
+                      </span>
+                    </div>
+                    <div className="flex flex-1 items-center justify-center pt-5">
+                      {project.logo ? (
+                        <img
+                          src={project.logo}
+                          alt={`${project.title} logo`}
+                          className="max-h-28 w-full max-w-[17rem] object-contain drop-shadow-[0_18px_28px_rgba(0,0,0,0.35)] sm:max-h-32"
+                        />
+                      ) : (
+                        <p className="max-w-[15rem] text-center text-2xl font-black">{project.title}</p>
+                      )}
+                    </div>
                   </div>
                   <div className="p-6">
                     <p className="text-sm font-black uppercase tracking-[0.14em] text-[#0047C8]">
