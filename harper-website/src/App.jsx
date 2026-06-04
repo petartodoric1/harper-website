@@ -151,8 +151,8 @@ function App() {
                 Technology. Design. Results.
               </p>
 
-              <h1 className="text-4xl font-black leading-[1.03] text-[#080A0C] sm:text-5xl lg:text-7xl">
-                Digitalna rješenja za firme koje žele izgledati ozbiljno online.
+              <h1 className="text-4xl font-black leading-[1.06] text-[#080A0C] sm:text-5xl lg:text-6xl">
+                Profesionalne web stranice i digitalna rješenja koja grade povjerenje, identitet i rast.
               </h1>
 
               <p className="mt-6 max-w-2xl text-lg leading-8 text-[#565B60]">
@@ -216,7 +216,7 @@ function App() {
           </div>
         </section>
 
-        <section id="o-nama" className="px-5 py-16 sm:px-6 md:py-24 lg:px-8">
+        <section id="o-nama" className="scroll-mt-32 px-5 py-16 sm:px-6 md:py-24 lg:scroll-mt-36 lg:px-8">
           <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
             <div>
               <p className="text-sm font-black uppercase tracking-[0.18em] text-[#0063EF]">O nama</p>
@@ -254,7 +254,10 @@ function App() {
           </div>
         </section>
 
-        <section id="usluge" className="bg-[#0B0F14] px-5 py-16 text-white sm:px-6 md:py-24 lg:px-8">
+        <section
+          id="usluge"
+          className="scroll-mt-32 bg-[#0B0F14] px-5 py-16 text-white sm:px-6 md:py-24 lg:scroll-mt-36 lg:px-8"
+        >
           <div className="mx-auto max-w-7xl">
             <div className="max-w-3xl">
               <p className="text-sm font-black uppercase tracking-[0.18em] text-[#6AA6FF]">Usluge</p>
@@ -300,7 +303,7 @@ function App() {
           </div>
         </section>
 
-        <section id="radovi" className="bg-[#F7F9FC] px-5 py-16 sm:px-6 md:py-24 lg:px-8">
+        <section id="radovi" className="scroll-mt-32 bg-[#F7F9FC] px-5 py-16 sm:px-6 md:py-24 lg:scroll-mt-36 lg:px-8">
           <div className="mx-auto max-w-7xl">
             <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
               <div className="max-w-3xl">
@@ -355,7 +358,10 @@ function App() {
           </div>
         </section>
 
-        <section id="kontakt" className="bg-[#0047C8] px-5 py-16 text-white sm:px-6 md:py-24 lg:px-8">
+        <section
+          id="kontakt"
+          className="scroll-mt-32 bg-[#0047C8] px-5 py-16 text-white sm:px-6 md:py-24 lg:scroll-mt-36 lg:px-8"
+        >
           <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-start">
             <div>
               <p className="text-sm font-black uppercase tracking-[0.18em] text-[#D9E8FF]">Kontakt</p>
